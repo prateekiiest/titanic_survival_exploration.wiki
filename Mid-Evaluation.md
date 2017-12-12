@@ -20,3 +20,4 @@ Once the write-up is complete, post the url of the link in the following format 
 --------------------------------
 
 ## Mid-Evaluation Write-Up
+* ![Vishal Garimella](https://github.com/vishal1383/titanic_survival_exploration/wiki)
